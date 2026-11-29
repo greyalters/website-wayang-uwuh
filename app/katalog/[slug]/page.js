@@ -23,7 +23,7 @@ export default async function DetailKatalog({ params }) {
   return (
     <div className="detail">
       <div className="detail-foto">
-        <Image src={p.foto} alt={p.nama} fill sizes="(max-width: 860px) 100vw, 360px" priority />
+        <Image src={p.foto} alt={p.nama} fill sizes="(max-width: 860px) 100vw, 450px" priority />
       </div>
       <div className="detail-info">
         <h1 className="detail-nama">{p.nama}</h1>
