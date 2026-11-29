@@ -59,8 +59,8 @@ main { flex: 1; }
 .katalog { padding: 64px 46px; }
 .katalog-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 36px 32px; max-width: 1100px; margin: 0 auto; }
 .kartu { display: block; }
-.kartu-foto { position: relative; aspect-ratio: 3 / 4; background: #d9d9d9; overflow: hidden; }
-.kartu-foto img { object-fit: contain; object-position: center; transition: transform .3s; }
+.kartu-foto { position: relative; aspect-ratio: 1 / 1; background: #d9d9d9; overflow: hidden; }
+.kartu-foto img { object-fit: cover; object-position: center; transition: transform .3s; }
 .kartu:hover .kartu-foto img { transform: scale(1.04); }
 .kartu-nama { font-size: 18px; font-weight: 700; margin-top: 8px; text-align: center; }
 .kartu-golongan { font-size: 15px; text-align: center; opacity: .8; margin-top: 2px; }
@@ -69,8 +69,8 @@ main { flex: 1; }
 
 /* ---------- Detail Katalog ---------- */
 .detail { max-width: 1000px; margin: 0 auto; padding: 110px 24px 100px; display: flex; gap: 68px; }
-.detail-foto { position: relative; width: 450px; height: 600px; flex-shrink: 0; background: #d9d9d9; }
-.detail-foto img { object-fit: contain; object-position: center; }
+.detail-foto { position: relative; width: 450px; height: 600px; flex-shrink: 0; background: #d9d9d9; overflow: hidden; }
+.detail-foto img { object-fit: cover; object-position: center; }
 .detail-info { padding-top: 6px; display: flex; flex-direction: column; }
 .detail-nama { font-family: var(--font-fell); font-size: 40px; font-weight: 400; line-height: 1.1; }
 .detail-jenis { font-size: 25px; font-weight: 700; }
