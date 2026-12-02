@@ -1,5 +1,6 @@
 import "./globals.css";
 import { cinzel, noto, fell } from "@/lib/fonts";
+import Link from "next/link";
 import Header from "@/components/Header";
 import { ALAMAT } from "@/lib/site";
 
@@ -14,7 +15,10 @@ export default function RootLayout({ children }) {
       <body>
         <Header />
         <main>{children}</main>
-        <footer className="footer">{ALAMAT}</footer>
+        <footer className="footer">
+          <span>{ALAMAT}</span>
+          <Link href="/admin" className="footer-admin" title="Masuk Admin">Admin</Link>
+        </footer>
       </body>
     </html>
   );
