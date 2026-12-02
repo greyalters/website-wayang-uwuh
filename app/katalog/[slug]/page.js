@@ -29,7 +29,14 @@ export default async function DetailKatalog({ params }) {
         <h1 className="detail-nama">{p.nama}</h1>
         {p.golongan && <p className="detail-jenis">{p.golongan}</p>}
         {p.cerita && <p className="detail-cerita">{p.cerita}</p>}
-        {harga && <p className="detail-harga">{harga}</p>}
+        {p.terjual ? (
+          <p className="detail-harga">
+            {harga && <span className="harga-coret">{harga}</span>}
+            <span className="label-terjual">Terjual</span>
+          </p>
+        ) : (
+          harga && <p className="detail-harga">{harga}</p>
+        )}
         <Link href="/katalog" className="kembali">Kembali ke Katalog</Link>
       </div>
     </div>
