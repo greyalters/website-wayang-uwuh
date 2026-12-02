@@ -19,3 +19,8 @@ alter table produk enable row level security;
 -- alter table produk rename column kategori to golongan;
 -- alter table produk alter column golongan drop not null;
 -- update produk set golongan = null where golongan in ('wayang','lukis-kaca','lukis-besek','lukis-kanvas');
+
+-- ------------------------------------------------------------------
+-- TAMBAHAN untuk halaman Admin (status Terjual). Jalankan sekali.
+-- ------------------------------------------------------------------
+alter table produk add column if not exists terjual boolean not null default false;

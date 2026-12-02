@@ -18,13 +18,14 @@ export default async function Katalog() {
           {produk.map((p) => {
             const harga = formatHarga(p.harga);
             return (
-              <Link key={p.slug} href={`/katalog/${p.slug}`} className="kartu">
+              <Link key={p.slug} href={`/katalog/${p.slug}`} className={`kartu${p.terjual ? " terjual" : ""}`}>
                 <div className="kartu-foto">
+                  {p.terjual && <span className="label-terjual">Terjual</span>}
                   <Image src={p.foto} alt={p.nama} fill sizes="(max-width: 860px) 50vw, 260px" />
                 </div>
                 <p className="kartu-nama">{p.nama}</p>
                 {p.golongan && <p className="kartu-golongan">{p.golongan}</p>}
-                {harga && <p className="kartu-harga">{harga}</p>}
+                {p.terjual ? <p className="kartu-harga">Terjual</p> : harga && <p className="kartu-harga">{harga}</p>}
               </Link>
             );
           })}
